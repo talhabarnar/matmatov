@@ -10,7 +10,9 @@ A chess game with a 3D board, a talking coach and a trainer full of famous check
 
 ## Play
 
-Download [`index.html`](index.html) and open it in Chrome, Edge, Safari or Firefox. It works offline.
+**[Play in your browser](https://talhabarnar.github.io/matmatov/)**
+
+Or download [`index.html`](index.html) and open it in Chrome, Edge, Safari or Firefox. It works offline.
 
 ## What it does
 
@@ -58,4 +60,4 @@ Matmatov is © 2026 Talha Barnar, all rights reserved. You may play it for free;
 
 ---
 
-**Türkçe:** Matmatov, tarayıcıda çalışan bir satranç oyunudur. `index.html` dosyasını indirip Chrome ile açman yeterli, kurulum gerekmez.
+**Türkçe:** Matmatov, tarayıcıda çalışan bir satranç oyunudur. [Buradan oyna](https://talhabarnar.github.io/matmatov/), kurulum gerekmez.
