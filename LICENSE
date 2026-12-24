@@ -1,0 +1,30 @@
+Matmatov
+Copyright (c) 2026 Talha Barnar. All Rights Reserved.
+Production Date: December 20, 2026
+
+This software, including its source code, artwork, data files, and all
+associated materials (the "Software"), is the proprietary property of
+the copyright holder. The Software is provided for Windows, macOS,
+Linux, and web browsers.
+
+Permission is granted to any person to open and play the Software, in
+unmodified form, free of charge, for personal, non-commercial purposes.
+
+ALL OTHER RIGHTS RESERVED. Apart from the permission above, no part of
+this Software may be copied, modified, merged, published, distributed,
+sublicensed, sold, rented, or otherwise made available to any third
+party, in whole or in part, in any form or by any means, without the
+prior written permission of the copyright holder.
+
+Third-party components (listed in THIRD_PARTY.md, among them the
+Stockfish chess engine and the Cburnett chess pieces) are not covered by
+the terms above. They remain subject to their own licenses, and nothing
+in this file limits the rights those licenses give you.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR
+ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

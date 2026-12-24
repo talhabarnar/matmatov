@@ -1,0 +1,4 @@
+pygame
+chess
+edge-tts
+espeakng-loader

@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+# made by the desktop app while it runs
+desktop/cache/
+desktop/player_stats.json
+desktop/coach_settings.json
+desktop/display_settings.json
+# over GitHub's file size limit: install Stockfish instead
+desktop/stockfish
